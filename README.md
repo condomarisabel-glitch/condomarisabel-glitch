@@ -12,7 +12,7 @@ Me interesan el análisis de datos, las redes y las soluciones digitales.
 
 ## Proyectos
 
-- [**YouTube Trends**](https://github.com/condomarisabel-glitch/Youtube-Trends) — Análisis en Python de los 5000 videos más vistos de YouTube: rankings, categorías, correlación likes–vistas y gráficos con Matplotlib.
+- [**YouTube Trends**](https://github.com/condomarisabel-glitch/youtube-trends) — Análisis en Python de los 5000 videos más vistos de YouTube: rankings, categorías, correlación likes–vistas y gráficos con Matplotlib.
 
 ## Contacto
 

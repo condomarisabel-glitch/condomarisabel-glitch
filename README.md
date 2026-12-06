@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Marisabel Condo
 
-<!--
-**condomarisabel-glitch/condomarisabel-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Computación en la Universidad Yachay Tech (Ecuador).
+Me interesan el análisis de datos, las redes y las soluciones digitales.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Lenguajes:** Python
+- **Librerías:** NumPy, Matplotlib
+- **Datos:** CSV
+- **Herramientas:** Git, GitHub
+
+## Proyectos
+
+- [**YouTube Trends**](https://github.com/condomarisabel-glitch/Youtube-Trends) — Análisis en Python de los 5000 videos más vistos de YouTube: rankings, categorías, correlación likes–vistas y gráficos con Matplotlib.
+
+## Contacto
+
+- LinkedIn: [marisabel-condo](https://www.linkedin.com/in/marisabel-condo-2a3098295/)
